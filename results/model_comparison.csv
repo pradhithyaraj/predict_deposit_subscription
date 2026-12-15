@@ -1,0 +1,4 @@
+Model,"CV ROC-AUC (train, 5-fold)",Test ROC-AUC,Test PR-AUC,Precision (yes),Recall (yes),F1 (yes),Subscribers found in top 20%
+Logistic Regression,0.741 ± 0.002,0.746,0.395,0.26,0.595,0.362,52.7%
+Random Forest,0.748 ± 0.008,0.762,0.412,0.478,0.404,0.438,56.1%
+LightGBM,0.744 ± 0.006,0.761,0.414,0.579,0.283,0.38,55.8%
